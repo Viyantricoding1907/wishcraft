@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WishCraft - Kartu Ucapan Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background">
+        <span>✨</span>
+        <span>💖</span>
+        <span>🌸</span>
+        <span>⭐</span>
+        <span>🎀</span>
+        <span>✨</span>
+    </div>
+
+    <header>
+        <h1>WishCraft <span>💌</span></h1>
+        <p>Every card tells a beautiful story.</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Buat Ucapan Spesialmu!</h2>
+            <p>
+                Sampaikan perasaan dan kebahagiaanmu
+                melalui kartu ucapan digital.
+            </p>
+        </section>
+
+        <section class="creator">
+
+            <div class="form-area">
+                <h2>🎨 Buat Kartu</h2>
+
+                <label for="nama">Nama penerima</label>
+                <input type="text" id="nama"
+                    placeholder="Contoh: Amanda">
+
+                <label for="pengirim">Nama pengirim</label>
+                <input type="text" id="pengirim"
+                    placeholder="Namamu">
+
+                <label for="jenis">Jenis ucapan</label>
+                <select id="jenis">
+                    <option value="🎂 Selamat Ulang Tahun!">Ulang Tahun</option>
+                    <option value="🎓 Selamat Wisuda!">Wisuda</option>
+                    <option value="💍 Selamat Menikah!">Pernikahan</option>
+                    <option value="🎄 Selamat Natal!">Natal</option>
+                    <option value="🎉 Selamat Tahun Baru!">Tahun Baru</option>
+                    <option value="💖 Terima Kasih!">Terima Kasih</option>
+                    <option value="🌷 Semangat Selalu!">Penyemangat</option>
+                </select>
+
+                <label for="pesan">Pesan ucapan</label>
+                <textarea id="pesan"
+                    placeholder="Tuliskan pesan spesialmu di sini..."></textarea>
+
+                <label for="tema">Pilih tema kartu</label>
+                <select id="tema">
+                    <option value="pink">Pink Romantic</option>
+                    <option value="purple">Purple Dream</option>
+                    <option value="blue">Blue Sky</option>
+                    <option value="gold">Golden Elegant</option>
+                </select>
+
+                <button id="buatKartu">
+                    Buat Kartu ✨
+                </button>
+            </div>
+
+            <div class="preview-area">
+                <h2>💌 Preview Kartu</h2>
+
+                <div class="card" id="kartu">
+                    <div class="card-content" id="isiKartu">
+                        <div class="envelope">💌</div>
+                        <h2>Kartu Ucapan</h2>
+                        <p>Kartu spesialmu akan muncul di sini.</p>
+                        <span>✨ WishCraft ✨</span>
+                    </div>
+                </div>
+
+                <div class="share-buttons">
+                    <button id="salinLink" class="secondary">
+                        🔗 Salin Link Kartu
+                    </button>
+
+                    <button id="whatsapp" class="whatsapp">
+                        💬 Bagikan WhatsApp
+                    </button>
+                </div>
+
+                <p id="status"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with 💖 by WishCraft</p>
+        <p>Spread happiness, one card at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
